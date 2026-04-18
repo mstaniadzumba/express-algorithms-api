@@ -1,0 +1,32 @@
+{
+  "name": "express-algorithms-api",
+  "version": "1.0.0",
+  "description": "A Node.js and Express API for practicing algorithm implementation.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index,js",
+    "test": "jest"
+  },
+  "engines": {
+    "node": ">=20 <23"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mstaniadzumba/express-algorithms-api.git"
+  },
+  "keywords": [],
+  "author": "Tania Dzumba",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mstaniadzumba/express-algorithms-api/issues"
+  },
+  "homepage": "https://github.com/mstaniadzumba/express-algorithms-api#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
